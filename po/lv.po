@@ -194,15 +194,15 @@ msgstr "Audio/datu CD"
 
 #: thunar-volman/tvm-block-device.c:829
 msgid "The CD in the drive contains both music and files"
-msgstr "Diskdzinī esošajā CD ir gan mūzika, gan faili"
+msgstr "Diskdzinī esošajā CD ir gan mūzika, gan datnes"
 
 #: thunar-volman/tvm-block-device.c:831
 msgid "Would you like to listen to music or browse the files?"
-msgstr "Vai vēlaties klausīties mūziku vai pārlūkot failus?"
+msgstr "Vai vēlaties klausīties mūziku vai pārlūkot datnes?"
 
 #: thunar-volman/tvm-block-device.c:834
 msgid "_Browse Files"
-msgstr "_Pārlūkot failus"
+msgstr "_Pārlūkot datnes"
 
 #: thunar-volman/tvm-block-device.c:835
 msgid "_Play CD"
@@ -344,11 +344,11 @@ msgstr "Izvēlieties lietotni"
 
 #: thunar-volman-settings/tvm-command-entry.c:208
 msgid "All Files"
-msgstr "Visi faili"
+msgstr "Visas datnes"
 
 #: thunar-volman-settings/tvm-command-entry.c:213
 msgid "Executable Files"
-msgstr "Izpildāmie faili"
+msgstr "Izpildāmās datnes"
 
 #: thunar-volman-settings/tvm-command-entry.c:228
 msgid "Perl Scripts"
@@ -405,7 +405,7 @@ msgstr "_Automātiski palaist programmas no jauniem diskiem un datu nesējiem"
 
 #: thunar-volman-settings/tvm-preferences-dialog.c:217
 msgid "Auto-open files on new drives and media"
-msgstr "Automātiski atvērt failus no jauniem diskiem un datu nesējiem"
+msgstr "Automātiski atvērt datnes no jauniem diskiem un datu nesējiem"
 
 #: thunar-volman-settings/tvm-preferences-dialog.c:228
 msgid "Blank CDs and DVDs"
@@ -463,7 +463,7 @@ msgstr "Portatīvie mūzikas atskaņotāji"
 
 #: thunar-volman-settings/tvm-preferences-dialog.c:388
 msgid "Play _music files when connected"
-msgstr "Atskaņot _mūzikas failus, kad ierīce pievienota"
+msgstr "Atskaņot _mūzikas datnes, kad ierīce pievienota"
 
 #. Cameras
 #: thunar-volman-settings/tvm-preferences-dialog.c:405
