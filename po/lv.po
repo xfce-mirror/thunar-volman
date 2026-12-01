@@ -139,42 +139,42 @@ msgstr "_Atvērt"
 #. generate notification info
 #: thunar-volman/tvm-block-device.c:613
 msgid "CD mounted"
-msgstr "CD montēts"
+msgstr "CD piemontēts"
 
 #: thunar-volman/tvm-block-device.c:614
 msgid "The CD was mounted automatically"
-msgstr "CD tika automātiski montēts"
+msgstr "CD tika automātiski piemontēts"
 
 #. generate notification info
 #: thunar-volman/tvm-block-device.c:619
 msgid "DVD mounted"
-msgstr "DVD montēts"
+msgstr "DVD piemontēts"
 
 #: thunar-volman/tvm-block-device.c:620
 msgid "The DVD was mounted automatically"
-msgstr "DVD tika automātiski montēts"
+msgstr "DVD tika automātiski piemontēts"
 
 #. generate notification info
 #: thunar-volman/tvm-block-device.c:625
 msgid "Blu-ray mounted"
-msgstr "Blu-ray montēts"
+msgstr "Blu-ray piemontēts"
 
 #: thunar-volman/tvm-block-device.c:626
 msgid "The Blu-ray was mounted automatically"
-msgstr "Blu-ray tika automātiski montēts"
+msgstr "Blu-ray tika automātiski piemontēts"
 
 #: thunar-volman/tvm-block-device.c:636
 msgid "Volume mounted"
-msgstr "Sējums montēts"
+msgstr "Sējums piemontēts"
 
 #: thunar-volman/tvm-block-device.c:639
 #, c-format
 msgid "The volume \"%s\" was mounted automatically"
-msgstr "Sējums „%s” tika automātiski montēts"
+msgstr "Sējums „%s” tika automātiski piemontēts"
 
 #: thunar-volman/tvm-block-device.c:644
 msgid "The inserted volume was mounted automatically"
-msgstr "Ievietotais sējums tika automātiski montēts"
+msgstr "Ievietotais sējums tika automātiski piemontēts"
 
 #: thunar-volman/tvm-block-device.c:698
 msgid "Unable to locate mount point"
@@ -182,7 +182,7 @@ msgstr "Neizdevās atrast montēšanas punktu"
 
 #: thunar-volman/tvm-block-device.c:743
 msgid "Unable to mount the device"
-msgstr "Neizdevās montēt ierīci"
+msgstr "Neizdevās piemontēt ierīci"
 
 #: thunar-volman/tvm-block-device.c:752
 msgid "Could not detect the volume corresponding to the device"
@@ -385,15 +385,15 @@ msgstr "Noņemamie datu nesēji"
 
 #: thunar-volman-settings/tvm-preferences-dialog.c:157
 msgid "_Mount removable drives when hot-plugged"
-msgstr "_Montēt noņemamos diskus, kad tie pievienoti darbības laikā"
+msgstr "Pie_montēt noņemamos diskus, kad tie pievienoti darbības laikā"
 
 #: thunar-volman-settings/tvm-preferences-dialog.c:175
 msgid "Mount _delay (seconds):"
-msgstr "Montēšanas _aizture (sekundes):"
+msgstr "Piemontēšanas _aizture (sekundes):"
 
 #: thunar-volman-settings/tvm-preferences-dialog.c:197
 msgid "Mount removable media when _inserted"
-msgstr "Montēt noņemamos datu nesējus, kad tie _ievietoti"
+msgstr "Piemontēt noņemamos datu nesējus, kad tie _ievietoti"
 
 #: thunar-volman-settings/tvm-preferences-dialog.c:204
 msgid "B_rowse removable media when inserted"
