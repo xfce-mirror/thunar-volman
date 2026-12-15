@@ -27,7 +27,7 @@ msgstr "Jaunpievienotās ierīces sysfs ceļš"
 #: thunar-volman/main.c:62
 #: thunar-volman-settings/thunar-volman-settings.desktop.in:4
 msgid "Configure management of removable drives and media"
-msgstr "Iestatīt noņemamo disku un datu nesēju pārvaldību"
+msgstr "Konfigurēt noņemamo disku un datu nesēju pārvaldību"
 
 #: thunar-volman/main.c:63
 msgid "Print version information and exit"
