@@ -1,3 +1,33 @@
+4.21.0 (2026-12-15)
+======
+- I18n: Update po/LINGUAS list
+- gobject-linter: Fix use_g_source_once
+- gobject-linter: Fix use_clear_functions
+- gobject-linter: Fix use_g_string_free_and_steal
+- gobject-linter: Fix use_g_set_str
+- gobject-linter: Fix missing_autoptr_cleanup
+- build: Bump requirements for Xfce 4.22
+- Pass the disc to the default video disc player
+- Remove G_GNUC_CONST
+- Reduce default mount delay to 2 seconds
+- Removable drives: Add configurable automount delay
+- I18n: Update po/LINGUAS list
+- build: Fix typo in optimization level
+- I18n: Update po/LINGUAS list
+- README.md: Add uninstall info
+- Remove autotools build
+- Update README after switchover to meson
+- I18n: Update po/LINGUAS list
+- Replace deprecated exo with libxfce4ui 4.21.0
+- Add support to meson
+- Translation Updates:
+  Albanian, Basque, Bulgarian, Catalan, Chinese (China), Chinese
+  (Taiwan), Czech, Dutch, English (United Kingdom), Esperanto,
+  Estonian, French, Georgian, German, Greek, Hungarian, Italian,
+  Japanese, Kazakh, Lao, Latin, Latvian, Lithuanian, Occitan (post
+  1500), Polish, Portuguese, Romanian, Russian, Serbian, Slovak,
+  Slovenian, Spanish, Swedish, Tatar, Thai, Uyghur, Vietnamese
+
 4.20.0 (2024-12-15)
 ======
 
