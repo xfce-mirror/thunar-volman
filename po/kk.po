@@ -25,20 +25,20 @@ msgstr "Жаңа салынған құрылғының sysfs жолы"
 #: thunar-volman/main.c:62
 #: thunar-volman-settings/thunar-volman-settings.desktop.in:4
 msgid "Configure management of removable drives and media"
-msgstr "Ауыстырмалы тасушылар мен дисктерді басқару"
+msgstr "Алынбалы дискілер мен тасымалдағыштарды басқаруды баптау"
 
 #: thunar-volman/main.c:63
 msgid "Print version information and exit"
-msgstr "Нұсқа ақпаратын шығару мен шығу"
+msgstr "Нұсқа туралы ақпаратты көрсетіп, шығу"
 
 #. setup application name
 #: thunar-volman/main.c:95
 msgid "Thunar Volume Manager"
-msgstr "Thunar тасушылар басқарушысы"
+msgstr "Thunar томдар басқарушысы"
 
 #: thunar-volman/main.c:119
 msgid "All rights reserved."
-msgstr "Барлық құқықтары қорғалған."
+msgstr "Барлық құқықтар қорғалған."
 
 #: thunar-volman/main.c:120
 #, c-format
@@ -52,7 +52,7 @@ msgstr "sysfs жолы \"%s\" болатын құрылғы жоқ"
 
 #: thunar-volman/main.c:186
 msgid "Must specify the sysfs path of new devices with --device-added"
-msgstr "Жаңа құрылғылар үшін syfs жолын --device-added көмегімен көрсету керек"
+msgstr "Жаңа құрылғылардың sysfs жолын --device-added параметрі арқылы көрсету керек"
 
 #. ...so we need to prompt what to do
 #: thunar-volman/tvm-block-device.c:200
@@ -65,7 +65,7 @@ msgstr "Тасымалданатын медиа плееріңізде фото�
 
 #: thunar-volman/tvm-block-device.c:202
 msgid "Would you like to import the photos or manage the music?"
-msgstr "Фотоларды импорттау немесе музыканы ойнатуды қалайсыз ба?"
+msgstr "Фотосуреттерді импорттау керек пе, әлде музыканы басқару керек пе?"
 
 #: thunar-volman/tvm-block-device.c:204 thunar-volman/tvm-block-device.c:273
 #: thunar-volman/tvm-block-device.c:375 thunar-volman/tvm-block-device.c:422
@@ -95,32 +95,32 @@ msgstr "Фото картасы табылды"
 msgid ""
 "There are photos on the card. Would you like to add these photos to your "
 "album?"
-msgstr "Картадан фотосуреттер табылды. Осы суреттерді альбомыңызға қосуды қалайсыз ба?"
+msgstr "Картадан фотосуреттер табылды. Оларды альбомға қосу керек пе?"
 
 #. prompt the user to execute the file
 #. prompt the user to execute this file
 #: thunar-volman/tvm-block-device.c:370 thunar-volman/tvm-block-device.c:417
 #, c-format
 msgid "Would you like to allow \"%s\" to run?"
-msgstr "\"%s\" жөнелтуге рұқсат етесіз бе?"
+msgstr "«%s» бағдарламасын іске қосуға рұқсат беру керек пе?"
 
 #: thunar-volman/tvm-block-device.c:373 thunar-volman/tvm-block-device.c:420
 msgid "Auto-Run Confirmation"
-msgstr "Автожөнелтуді растау"
+msgstr "Автоматты түрде іске қосуды растау"
 
 #: thunar-volman/tvm-block-device.c:374 thunar-volman/tvm-block-device.c:421
 msgid "Auto-Run capability detected"
-msgstr "Автожөнелту мүмкіндігі табылды"
+msgstr "Автоматты түрде іске қосу мүмкіндігі анықталды"
 
 #: thunar-volman/tvm-block-device.c:376 thunar-volman/tvm-block-device.c:423
 msgid "_Allow Auto-Run"
-msgstr "_Автожөнелтуді рұқсат ету"
+msgstr "_Автоматты түрде іске қосуға рұқсат ету"
 
 #. prompt the user whether to autoopen this file
 #: thunar-volman/tvm-block-device.c:499
 #, c-format
 msgid "Would you like to open \"%s\"?"
-msgstr "\"%s\" ашу қалайсыз ба?"
+msgstr "«%s» нысанын ашқыңыз келе ме?"
 
 #: thunar-volman/tvm-block-device.c:502
 msgid "Auto-Open Confirmation"
@@ -141,7 +141,7 @@ msgstr "CD дискі тіркелді"
 
 #: thunar-volman/tvm-block-device.c:614
 msgid "The CD was mounted automatically"
-msgstr "CD дискі автотіркелді"
+msgstr "CD дискісі автоматты түрде тіркелді"
 
 #. generate notification info
 #: thunar-volman/tvm-block-device.c:619
@@ -150,7 +150,7 @@ msgstr "DVD дискі тіркелді"
 
 #: thunar-volman/tvm-block-device.c:620
 msgid "The DVD was mounted automatically"
-msgstr "DVD дискі автотіркелді"
+msgstr "DVD дискісі автоматты түрде тіркелді"
 
 #. generate notification info
 #: thunar-volman/tvm-block-device.c:625
@@ -159,20 +159,20 @@ msgstr "Blu-ray тіркелді"
 
 #: thunar-volman/tvm-block-device.c:626
 msgid "The Blu-ray was mounted automatically"
-msgstr "Blu-ray автотіркелді"
+msgstr "Blu-ray дискісі автоматты түрде тіркелді"
 
 #: thunar-volman/tvm-block-device.c:636
 msgid "Volume mounted"
-msgstr "Бөлім тіркелді"
+msgstr "Том тіркелді"
 
 #: thunar-volman/tvm-block-device.c:639
 #, c-format
 msgid "The volume \"%s\" was mounted automatically"
-msgstr "\"%s\" бөлімі сәтті тіркелді"
+msgstr "«%s» томы автоматты түрде тіркелді"
 
 #: thunar-volman/tvm-block-device.c:644
 msgid "The inserted volume was mounted automatically"
-msgstr "Салынған диск бөлімі сәтті тіркелді"
+msgstr "Салынған том автоматты түрде тіркелді"
 
 #: thunar-volman/tvm-block-device.c:698
 msgid "Unable to locate mount point"
@@ -184,19 +184,19 @@ msgstr "Құрылғыны тіркеу мүмкін емес"
 
 #: thunar-volman/tvm-block-device.c:752
 msgid "Could not detect the volume corresponding to the device"
-msgstr "Құрылғыға сәйкес бөлім табылмады"
+msgstr "Құрылғыға сәйкес том табылмады"
 
 #: thunar-volman/tvm-block-device.c:828
 msgid "Audio/Data CD"
-msgstr "Аудио/Мәлімет CD"
+msgstr "Музыка мен деректер жазылған CD"
 
 #: thunar-volman/tvm-block-device.c:829
 msgid "The CD in the drive contains both music and files"
-msgstr "Салынған CD дискіде музыка мен файлдар бар"
+msgstr "Жетектегі CD дискісінде музыка да, файлдар да бар"
 
 #: thunar-volman/tvm-block-device.c:831
 msgid "Would you like to listen to music or browse the files?"
-msgstr "Музыканы тындауды не файлдарды қарап шығуды қалайсыз ба?"
+msgstr "Музыка тыңдағыңыз келе ме, әлде файлдарды шолғыңыз келе ме?"
 
 #: thunar-volman/tvm-block-device.c:834
 msgid "_Browse Files"
@@ -204,7 +204,7 @@ msgstr "_Файлдарды қарап шығу"
 
 #: thunar-volman/tvm-block-device.c:835
 msgid "_Play CD"
-msgstr "CD _ойнау"
+msgstr "CD _ойнату"
 
 #: thunar-volman/tvm-block-device.c:929
 #, c-format
@@ -214,7 +214,7 @@ msgstr "Белгісіз блоктық құрылғы түрі \"%s\""
 #: thunar-volman/tvm-device.c:137
 #, c-format
 msgid "Device type \"%s\" not supported"
-msgstr "Құрылғы \"%s\" түріне қолдау жоқ"
+msgstr "«%s» түріндегі құрылғыларға қолдау жоқ"
 
 #: thunar-volman/tvm-input-device.c:71
 msgid "Keyboard detected"
@@ -243,23 +243,23 @@ msgstr "Тышқан табылды"
 #: thunar-volman/tvm-input-device.c:138
 #, c-format
 msgid "Unsupported input device type \"%s\""
-msgstr "Енгізу құрылғының \"%s\" түрі үшін қолдау жоқ"
+msgstr "«%s» түріндегі енгізу құрылғыларына қолдау жоқ"
 
 #: thunar-volman/tvm-run.c:167
 msgid "Autoburning of blank CDs and DVDs is disabled"
-msgstr "CD мен DVD дисктерді автожазу сөндірілген"
+msgstr "Бос CD және DVD дискілеріне автоматты түрде жазу сөндірілген"
 
 #: thunar-volman/tvm-run.c:185
 msgid "Blank DVD inserted"
-msgstr "Таза DVD салынды"
+msgstr "Бос DVD дискісі салынды"
 
 #: thunar-volman/tvm-run.c:186
 msgid "You have inserted a blank DVD."
-msgstr "Сіз бос DVD дискті салдыңыз."
+msgstr "Бос DVD дискісін салдыңыз."
 
 #: thunar-volman/tvm-run.c:187 thunar-volman/tvm-run.c:198
 msgid "What would you like to do?"
-msgstr "Не істеуді қалайсыз?"
+msgstr "Не істеу керек?"
 
 #: thunar-volman/tvm-run.c:189
 msgid "Burn _DVD"
@@ -267,23 +267,23 @@ msgstr "DVD ж_азу"
 
 #: thunar-volman/tvm-run.c:196
 msgid "Blank CD inserted"
-msgstr "Таза CD дискі салынды"
+msgstr "Бос CD дискісі салынды"
 
 #: thunar-volman/tvm-run.c:197
 msgid "You have inserted a blank CD."
-msgstr "Сіз бос CD дискті салдыңыз."
+msgstr "Бос CD дискісін салдыңыз."
 
 #: thunar-volman/tvm-run.c:200
 msgid "Burn _Data CD"
-msgstr "Мә_лімет CD дискін жазу"
+msgstr "CD дискісіне _деректер жазу"
 
 #: thunar-volman/tvm-run.c:201
 msgid "Burn _Audio CD"
-msgstr "Ау_дио CD дискін жазу"
+msgstr "Ау_дио CD жазу"
 
 #: thunar-volman/tvm-run.c:225
 msgid "The burn command may not be empty"
-msgstr "Дискті жазу командасы бос болмауы керек"
+msgstr "Дискіге жазу командасы бос болмауы керек"
 
 #: thunar-volman/tvm-run.c:264
 msgid "The CD player command is undefined"
@@ -295,7 +295,7 @@ msgstr "Камера табылды"
 
 #: thunar-volman/tvm-usb-device.c:59
 msgid "A photo camera was detected"
-msgstr "Фото камера табылды"
+msgstr "Фотокамера табылды"
 
 #: thunar-volman/tvm-usb-device.c:67
 msgid "Printer detected"
@@ -308,7 +308,7 @@ msgstr "USB принтері табылды"
 #: thunar-volman/tvm-usb-device.c:96
 #, c-format
 msgid "Unsupported USB device type \"%s\""
-msgstr "Қолдауы жоқ \"%s\" USB құрылғы түрі"
+msgstr "«%s» түріндегі USB құрылғыларына қолдау жоқ"
 
 #: thunar-volman-settings/main.c:40
 msgid "Settings manager socket"
@@ -316,17 +316,17 @@ msgstr "Баптаулар басқарушысының сокеті"
 
 #: thunar-volman-settings/main.c:40
 msgid "SOCKET ID"
-msgstr "SOCKET ID"
+msgstr "СОКЕТ ИДЕНТИФИКАТОРЫ"
 
 #. setup application name
 #: thunar-volman-settings/main.c:57
 msgid "Thunar Volume Manager Settings"
-msgstr "Thunar тасушылар басқарушысы баптаулары"
+msgstr "Thunar томдар басқарушысының баптаулары"
 
 #: thunar-volman-settings/thunar-volman-settings.desktop.in:3
 #: thunar-volman-settings/tvm-preferences-dialog.c:99
 msgid "Removable Drives and Media"
-msgstr "Ауыстырмалы дисктер мен тасушылар"
+msgstr "Алынбалы дискілер мен тасымалдағыштар"
 
 #: thunar-volman-settings/tvm-command-entry.c:197
 msgid "Select an Application"
@@ -379,11 +379,11 @@ msgstr "Сақтау құрылғылары"
 
 #: thunar-volman-settings/tvm-preferences-dialog.c:138
 msgid "Removable Storage"
-msgstr "Ауыстырмалы тасушылар"
+msgstr "Алынбалы тасымалдағыштар"
 
 #: thunar-volman-settings/tvm-preferences-dialog.c:157
 msgid "_Mount removable drives when hot-plugged"
-msgstr "Ауыстырмалы дискт_ер салынғанда оларды тіркеу"
+msgstr "Алынбалы дискілерді қосқанда _тіркеу"
 
 #: thunar-volman-settings/tvm-preferences-dialog.c:175
 msgid "Mount _delay (seconds):"
@@ -391,35 +391,35 @@ msgstr "Тіркеу кі_дірісі (секундпен):"
 
 #: thunar-volman-settings/tvm-preferences-dialog.c:197
 msgid "Mount removable media when _inserted"
-msgstr "Ауы_стырмалы тасушылар салынғанда оларды тіркеу"
+msgstr "Алынбалы тасымалдағыштарды салғанда тір_кеу"
 
 #: thunar-volman-settings/tvm-preferences-dialog.c:204
 msgid "B_rowse removable media when inserted"
-msgstr "Ауыст_ырмалы дисктер салынғанда оларды қарап шығу"
+msgstr "Алынбалы тасымалдағыштарды салғанда шо_лу"
 
 #: thunar-volman-settings/tvm-preferences-dialog.c:211
 msgid "_Auto-run programs on new drives and media"
-msgstr "Жаңа дис_ктер мен тасушылар үшін бағдарламаларды автожөнелту"
+msgstr "Жаңа дискілер мен тасымалдағыштардағы бағдарламаларды _автоматты түрде іске қосу"
 
 #: thunar-volman-settings/tvm-preferences-dialog.c:217
 msgid "Auto-open files on new drives and media"
-msgstr "Жаңа дисктер мен тасушыларда файлдарды а_вто ашу"
+msgstr "Жаңа дискілер мен тасымалдағыштардағы файлдарды автоматты түрде ашу"
 
 #: thunar-volman-settings/tvm-preferences-dialog.c:228
 msgid "Blank CDs and DVDs"
-msgstr "Таза CD мен DVD дисктер"
+msgstr "Бос CD және DVD дискілері"
 
 #: thunar-volman-settings/tvm-preferences-dialog.c:247
 msgid "_Burn a CD or DVD when a blank disc is inserted"
-msgstr "_Таза CD не DVD салынғанда оларды жазу"
+msgstr "Бос CD немесе DVD дискісін салғанда оған _жазу"
 
 #: thunar-volman-settings/tvm-preferences-dialog.c:257
 msgid "Command for _Data CDs:"
-msgstr "Мә_лімет CD үшін команда:"
+msgstr "_Деректер жазылатын CD дискілеріне арналған команда:"
 
 #: thunar-volman-settings/tvm-preferences-dialog.c:266
 msgid "Command for A_udio CDs:"
-msgstr "_Аудио CD үшін команда:"
+msgstr "А_удио CD дискілеріне арналған команда:"
 
 #. Multimedia
 #: thunar-volman-settings/tvm-preferences-dialog.c:281
@@ -428,11 +428,11 @@ msgstr "Мультимедиа"
 
 #: thunar-volman-settings/tvm-preferences-dialog.c:292
 msgid "Audio CDs"
-msgstr "Audio CD"
+msgstr "Аудио CD дискілері"
 
 #: thunar-volman-settings/tvm-preferences-dialog.c:311
 msgid "Play _audio CDs when inserted"
-msgstr "Ауд_ио CD салынғанда оны ойнау"
+msgstr "Ауд_ио CD дискісін салғанда ойнату"
 
 #: thunar-volman-settings/tvm-preferences-dialog.c:317
 #: thunar-volman-settings/tvm-preferences-dialog.c:442
@@ -443,11 +443,11 @@ msgstr "Команд_а:"
 
 #: thunar-volman-settings/tvm-preferences-dialog.c:330
 msgid "Video CDs/DVDs/Blu-rays"
-msgstr "Видео CD/DVD/Blu-ray дисктері"
+msgstr "Видео жазылған CD, DVD және Blu-ray дискілері"
 
 #: thunar-volman-settings/tvm-preferences-dialog.c:349
 msgid "Play _video CDs, DVDs, and Blu-rays when inserted"
-msgstr "_Видео CD, DVD немесе Blu-ray салынғанда оны ойнату"
+msgstr "_Видео жазылған CD, DVD және Blu-ray дискілерін салғанда ойнату"
 
 #: thunar-volman-settings/tvm-preferences-dialog.c:356
 #: thunar-volman-settings/tvm-preferences-dialog.c:394
@@ -457,11 +457,11 @@ msgstr "К_оманда:"
 
 #: thunar-volman-settings/tvm-preferences-dialog.c:369
 msgid "Portable Music Players"
-msgstr "Тасымалданатын медиа плеерлер"
+msgstr "Тасымалды медиаплеерлер"
 
 #: thunar-volman-settings/tvm-preferences-dialog.c:388
 msgid "Play _music files when connected"
-msgstr "Қосы_лғанда, музыканы ойнату"
+msgstr "Қосылғанда _музыкалық файлдарды ойнату"
 
 #. Cameras
 #: thunar-volman-settings/tvm-preferences-dialog.c:405
@@ -474,7 +474,7 @@ msgstr "Цифрлық камералар"
 
 #: thunar-volman-settings/tvm-preferences-dialog.c:435
 msgid "Import digital photographs when connected"
-msgstr "Қосылғанда, цифрлық фотоларды импорттау"
+msgstr "Қосылғанда цифрлық фотосуреттерді импорттау"
 
 #. Printers
 #: thunar-volman-settings/tvm-preferences-dialog.c:453
@@ -484,7 +484,7 @@ msgstr "Принтерлер"
 
 #: thunar-volman-settings/tvm-preferences-dialog.c:483
 msgid "Automatically run a program when a _printer is connected"
-msgstr "Принтер қосылғанда бағдарламаны а_вто жөнелту"
+msgstr "_Принтер қосылғанда бағдарламаны автоматты түрде іске қосу"
 
 #. Input Devices
 #: thunar-volman-settings/tvm-preferences-dialog.c:501
@@ -497,7 +497,7 @@ msgstr "Пернетақталар"
 
 #: thunar-volman-settings/tvm-preferences-dialog.c:531
 msgid "Automatically run a program when a USB _keyboard is connected"
-msgstr "USB _пернетақта қосылғанда, бағдарламаны автожөнелту"
+msgstr "USB _пернетақтасы қосылғанда бағдарламаны автоматты түрде іске қосу"
 
 #: thunar-volman-settings/tvm-preferences-dialog.c:551
 msgid "Mice"
@@ -505,7 +505,7 @@ msgstr "Тышқандар"
 
 #: thunar-volman-settings/tvm-preferences-dialog.c:570
 msgid "Automatically run a program when a USB _mouse is connected"
-msgstr "USB _тышқан қосылғанда, бағдарламаны автожөнелту"
+msgstr "USB _тышқаны қосылғанда бағдарламаны автоматты түрде іске қосу"
 
 #: thunar-volman-settings/tvm-preferences-dialog.c:590
 msgid "Tablet"
@@ -513,7 +513,7 @@ msgstr "Планшет"
 
 #: thunar-volman-settings/tvm-preferences-dialog.c:609
 msgid "Automatically run a program when a _tablet is connected"
-msgstr "Планшет қосылғанда _бағдарламаны автожөнелту"
+msgstr "_Планшет қосылғанда бағдарламаны автоматты түрде іске қосу"
 
 #: thunar-volman-settings/tvm-preferences-dialog.c:616
 msgid "Com_mand:"
