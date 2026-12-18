@@ -24,11 +24,11 @@ msgstr "Via sysfs apparātūs nūper additī"
 #: thunar-volman/main.c:62
 #: thunar-volman-settings/thunar-volman-settings.desktop.in:4
 msgid "Configure management of removable drives and media"
-msgstr "Mūtā optiōnēs prō apparātibus et mediīs removēbilibus"
+msgstr "Mūtā optiōnēs prō apparātibus et mediīs mōbilibus"
 
 #: thunar-volman/main.c:63
 msgid "Print version information and exit"
-msgstr "Ostende informātiōnem dē versiōne et exī"
+msgstr "Ostende īnfōrmātiōnem dē versiōne et exī"
 
 #. setup application name
 #: thunar-volman/main.c:95
@@ -71,7 +71,7 @@ msgstr "Vīsne importāre photographiās aut administrāre mūsicam?"
 #: thunar-volman/tvm-block-device.c:504 thunar-volman/tvm-block-device.c:833
 #: thunar-volman/tvm-run.c:188 thunar-volman/tvm-run.c:199
 msgid "Ig_nore"
-msgstr "Ig_nōrā"
+msgstr "_Neglege"
 
 #: thunar-volman/tvm-block-device.c:205 thunar-volman/tvm-block-device.c:274
 msgid "Import _Photos"
@@ -101,7 +101,7 @@ msgstr "Photographiae in chartā sunt. Vīsne hās photographiās ad album tuum 
 #: thunar-volman/tvm-block-device.c:370 thunar-volman/tvm-block-device.c:417
 #, c-format
 msgid "Would you like to allow \"%s\" to run?"
-msgstr "Vīsne permittere ut \"%s\" incipiat?"
+msgstr "Vīsne permittere ut \"%s\" currat?"
 
 #: thunar-volman/tvm-block-device.c:373 thunar-volman/tvm-block-device.c:420
 msgid "Auto-Run Confirmation"
@@ -217,11 +217,11 @@ msgstr "Genus apparātūs \"%s\" nōn sustinētur"
 
 #: thunar-volman/tvm-input-device.c:71
 msgid "Keyboard detected"
-msgstr "Clāviatūra dētecta est"
+msgstr "Clāviātūra dētecta est"
 
 #: thunar-volman/tvm-input-device.c:72
 msgid "A keyboard was detected"
-msgstr "Clāviatūra dētecta est"
+msgstr "Clāviātūra dētecta est"
 
 #: thunar-volman/tvm-input-device.c:83 thunar-volman/tvm-input-device.c:98
 msgid "Tablet detected"
@@ -282,11 +282,11 @@ msgstr "Scrībe CD _sonōrum"
 
 #: thunar-volman/tvm-run.c:225
 msgid "The burn command may not be empty"
-msgstr "Mandātum scrīptiōnis vacuum esse nōn potest"
+msgstr "Iussum scrīptiōnis vacuum esse nōn potest"
 
 #: thunar-volman/tvm-run.c:264
 msgid "The CD player command is undefined"
-msgstr "Mandātum reprōductōris CD nōn est constitūtum"
+msgstr "Iussum reprōductōris CD nōn est constitūtum"
 
 #: thunar-volman/tvm-usb-device.c:58
 msgid "Camera detected"
@@ -325,7 +325,7 @@ msgstr "Optiōnēs adminīstrātōris volūminum Thunar"
 #: thunar-volman-settings/thunar-volman-settings.desktop.in:3
 #: thunar-volman-settings/tvm-preferences-dialog.c:99
 msgid "Removable Drives and Media"
-msgstr "Apparātūs removēbilēs et media removēbilia"
+msgstr "Apparātūs mōbilēs et media mōbilia"
 
 #: thunar-volman-settings/tvm-command-entry.c:197
 msgid "Select an Application"
@@ -361,7 +361,7 @@ msgstr "Scrīpta Ruby"
 
 #: thunar-volman-settings/tvm-command-entry.c:246
 msgid "Shell Scripts"
-msgstr "Scrīpta mandātōrum"
+msgstr "Scrīpta iussōrum"
 
 #: thunar-volman-settings/tvm-preferences-dialog.c:109
 msgid "Help"
@@ -378,11 +378,11 @@ msgstr "Memoria"
 
 #: thunar-volman-settings/tvm-preferences-dialog.c:138
 msgid "Removable Storage"
-msgstr "Memoria removēbilis"
+msgstr "Memoria mōbilis"
 
 #: thunar-volman-settings/tvm-preferences-dialog.c:157
 msgid "_Mount removable drives when hot-plugged"
-msgstr "_Colligā apparātūs removēbilēs cum inter operandum conectuntur"
+msgstr "_Colligā apparātūs mōbilēs cum inter operandum conectuntur"
 
 #: thunar-volman-settings/tvm-preferences-dialog.c:175
 msgid "Mount _delay (seconds):"
@@ -390,11 +390,11 @@ msgstr "_Mora colligātiōnis (secunda):"
 
 #: thunar-volman-settings/tvm-preferences-dialog.c:197
 msgid "Mount removable media when _inserted"
-msgstr "Colligā media removēbilia cum _inseruntur"
+msgstr "Colligā media mōbilia cum _inseruntur"
 
 #: thunar-volman-settings/tvm-preferences-dialog.c:204
 msgid "B_rowse removable media when inserted"
-msgstr "_Explōrā media removēbilia cum inseruntur"
+msgstr "_Explōrā media mōbilia cum inseruntur"
 
 #: thunar-volman-settings/tvm-preferences-dialog.c:211
 msgid "_Auto-run programs on new drives and media"
@@ -414,16 +414,16 @@ msgstr "_Scrībe CD aut DVD cum discus vacuus inseritur"
 
 #: thunar-volman-settings/tvm-preferences-dialog.c:257
 msgid "Command for _Data CDs:"
-msgstr "Mandātum prō CD _datōrum:"
+msgstr "Iussum prō CD _datōrum:"
 
 #: thunar-volman-settings/tvm-preferences-dialog.c:266
 msgid "Command for A_udio CDs:"
-msgstr "Mandātum prō CD s_onōrum:"
+msgstr "Iussum prō CD s_onōrum:"
 
 #. Multimedia
 #: thunar-volman-settings/tvm-preferences-dialog.c:281
 msgid "Multimedia"
-msgstr "Imāginēs et Sonī"
+msgstr "Imāginēs et sonī"
 
 #: thunar-volman-settings/tvm-preferences-dialog.c:292
 msgid "Audio CDs"
@@ -438,21 +438,21 @@ msgstr "Reprōdūc CD _sonōrum cum inseruntur"
 #: thunar-volman-settings/tvm-preferences-dialog.c:490
 #: thunar-volman-settings/tvm-preferences-dialog.c:538
 msgid "_Command:"
-msgstr "_Mandātum:"
+msgstr "_Iussum:"
 
 #: thunar-volman-settings/tvm-preferences-dialog.c:330
 msgid "Video CDs/DVDs/Blu-rays"
-msgstr "CD/DVD/Blu-ray vīsiōnum"
+msgstr "CD/DVD/Blu-ray pelliculārum"
 
 #: thunar-volman-settings/tvm-preferences-dialog.c:349
 msgid "Play _video CDs, DVDs, and Blu-rays when inserted"
-msgstr "Reprōdūc CD, DVD et Blu-ray _vīsiōnum cum inseruntur"
+msgstr "Reprōdūc CD, DVD et Blu-ray _pelliculārum cum inseruntur"
 
 #: thunar-volman-settings/tvm-preferences-dialog.c:356
 #: thunar-volman-settings/tvm-preferences-dialog.c:394
 #: thunar-volman-settings/tvm-preferences-dialog.c:577
 msgid "C_ommand:"
-msgstr "M_andātum:"
+msgstr "I_ussum:"
 
 #: thunar-volman-settings/tvm-preferences-dialog.c:369
 msgid "Portable Music Players"
@@ -492,11 +492,11 @@ msgstr "Apparātūs ingressūs"
 
 #: thunar-volman-settings/tvm-preferences-dialog.c:512
 msgid "Keyboards"
-msgstr "Clāviatūrae"
+msgstr "Clāviātūrae"
 
 #: thunar-volman-settings/tvm-preferences-dialog.c:531
 msgid "Automatically run a program when a USB _keyboard is connected"
-msgstr "Sponte exsequere programma cum _clāviatūra USB coniungitur"
+msgstr "Sponte exsequere programma cum _clāviātūra USB coniungitur"
 
 #: thunar-volman-settings/tvm-preferences-dialog.c:551
 msgid "Mice"
@@ -516,4 +516,4 @@ msgstr "Sponte exsequere programma cum _tabella coniungitur"
 
 #: thunar-volman-settings/tvm-preferences-dialog.c:616
 msgid "Com_mand:"
-msgstr "_Mandātum:"
+msgstr "Ius_sum:"
